@@ -100,7 +100,7 @@ class Solution:
 
 ### 3. Set of Reachable Sums (Your Solution)
 
-<img width="1152/2" height="610/2" alt="image" src="https://github.com/user-attachments/assets/73db1c4a-b9ee-4195-95b8-beb3c4f39460" />
+<img width="1152/4" height="610/4" alt="image" src="https://github.com/user-attachments/assets/73db1c4a-b9ee-4195-95b8-beb3c4f39460" />
 
 
 ```python
