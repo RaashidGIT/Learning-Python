@@ -123,6 +123,9 @@ class Solution:
         return row[0]
 ```
 
+<img width="1210" height="668" alt="image" src="https://github.com/user-attachments/assets/466176b0-eab2-4159-a3bb-e7c1e95516fc" />
+
+
 - **Time:** O(m x n)
 - **Space:** O(n)
 - **Verdict:** Optimal for the DP family, and your complexity comments are correct. Your version mirrors the grid, so the "start" is effectively at the right end and the answer ends up in `row[0]`. By symmetry the count is the same.
