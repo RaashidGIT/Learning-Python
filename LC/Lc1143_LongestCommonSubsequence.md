@@ -99,6 +99,8 @@ class Solution:
 
 ### 3. Bottom-Up DP, Full 2D Table (Your Solution)
 
+<img width="841/2" height="680/2" alt="image" src="https://github.com/user-attachments/assets/926799bd-12ef-44ba-8653-21d316c07bd4" />
+
 ```python
 class Solution:
     def longestCommonSubsequence(self, text1: str, text2: str) -> int:
